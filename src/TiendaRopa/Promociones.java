@@ -6,6 +6,7 @@ public class Promociones {
 
         System.out.println("\n--- 1. Cálculo de compra en tienda de ropa Maggie Shop---");
 
+
         String tipo = prenda.toLowerCase();
         double precioBase = 0;
 
@@ -27,6 +28,7 @@ public class Promociones {
                 precioBase = 80000;
                 System.out.println("Prenda: Chaqueta → $80.000");
                 break;
+
 
             default:
                 System.out.println("Tipo de prenda no válido.");
