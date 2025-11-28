@@ -10,7 +10,6 @@ public class Promociones {
         String tipo = prenda.toLowerCase();
         double precioBase = 0;
 
-
         switch (tipo) {
 
             case "camisa":

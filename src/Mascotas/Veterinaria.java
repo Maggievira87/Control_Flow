@@ -4,8 +4,6 @@ public class Veterinaria {
 
         System.out.println("\n --- 1. Clasificación de mascota ---");
 
-
-
         String tipo = tipoAnimal.toLowerCase();
         String veterinario;
 

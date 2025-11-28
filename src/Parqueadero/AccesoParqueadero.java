@@ -5,7 +5,6 @@ public class AccesoParqueadero {
 
         System.out.println("\n--- 1. Control de acceso al parqueadero ---");
 
-
         String tipo = tipoVehiculo.toLowerCase();
         double costoBase = 0;
 
