@@ -5,7 +5,7 @@ public class Supermercado {
 
         System.out.println("\n --- 1. Cálculo de descuento del supermercado");
 
-        // Calcular
+        // Calcular Super
 
         double descuentoTotal = 0;
 

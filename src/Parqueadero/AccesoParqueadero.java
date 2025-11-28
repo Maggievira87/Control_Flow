@@ -4,6 +4,7 @@ public class AccesoParqueadero {
     public static void calcularCosto(String tipoVehiculo, int horaLlegada) {
 
         System.out.println("\n--- 1. Control de acceso al parqueadero ---");
+        // Mascotas parqueadero
 
         String tipo = tipoVehiculo.toLowerCase();
         double costoBase = 0;

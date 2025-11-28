@@ -3,6 +3,7 @@ public class Veterinaria {
     public static void clasificarMascota(String tipoAnimal, int edad) {
 
         System.out.println("\n --- 1. Clasificación de mascota ---");
+        // Mascotas Calcular
 
         String tipo = tipoAnimal.toLowerCase();
         String veterinario = "";
