@@ -2,13 +2,12 @@ package TiendaRopa;
 
 public class Promociones {
     public static void calcularTotal(String prenda, int cantidad) {
-        //  parqueadero
+
 
         System.out.println("\n--- 1. Cálculo de compra en tienda de ropa Maggie Shop---");
 
         String tipo = prenda.toLowerCase();
         double precioBase = 0;
-        //
 
 
         switch (tipo) {

@@ -6,7 +6,7 @@ public class Main {
         Supermercado.calcularFactura(129, 11, true);
         Supermercado.calcularFactura(78, 4, false);
 
-        //Calcular
+
 
         Supermercado.estadoCompra("nueva");
         Supermercado.estadoCompra("procesando");
