@@ -7,7 +7,7 @@ public class Veterinaria {
 
 
         String tipo = tipoAnimal.toLowerCase();
-        String veterinario = "";
+        String veterinario;
 
         switch (tipo) {
             case "perro":
